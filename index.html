@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Dentist Grimsby — Lake Dental provides trusted general, cosmetic, emergency dentistry, root canal, bridges, dentures and night guards in Grimsby, Ontario. Call 905-309-5757." />
+<meta name="robots" content="index, follow" />
+<title>Dentist Grimsby | Lake Dental — General, Cosmetic & Emergency Dentistry</title>
+<link rel="preconnect" href="https://cdn.tailwindcss.com" />
+<link rel="preconnect" href="https://image.qwenlm.ai" />
+<link rel="dns-prefetch" href="https://fonts.bunny.net" />
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800|playfair-display:700,800&display=swap" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: '#FFB236',
+          brandDark: '#E89A1C',
+          cream: '#FFF8EC',
+          ink: '#1C1A17'
+        },
+        fontFamily: {
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          serif: ['"Playfair Display"', 'Georgia', 'serif']
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #1C1A17; }
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%); }
+  .wave-divider { position: relative; }
+  .wave-divider::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 60px;
+    background: linear-gradient(to bottom, transparent, #FFF8EC);
+  }
+  .faq-answer { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .faq-item.open .faq-answer { max-height: 400px; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-icon { transition: transform .3s ease; }
+  .service-card:hover .service-icon { transform: scale(1.1) rotate(-6deg); }
+  .service-icon { transition: transform .35s ease; }
+  .img-fixed { aspect-ratio: 4/3; object-fit: cover; width: 100%; height: auto; }
+  .img-square { aspect-ratio: 1/1; object-fit: cover; width: 100%; height: auto; }
+  .img-hero { aspect-ratio: 16/10; object-fit: cover; width: 100%; height: 100%; }
+  .scroll-fade { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+  .scroll-fade.visible { opacity: 1; transform: translateY(0); }
+  .cta-pulse { animation: pulse 2.2s infinite; }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255,178,54,.55); }
+    50% { box-shadow: 0 0 0 14px rgba(255,178,54,0); }
+  }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- Top announcement -->
+<div class="bg-ink text-cream text-sm">
+  <div class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-2">
+    <span class="flex items-center gap-2">
+      <svg class="w-4 h-4 text-brand" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+      Call today: <a href="tel:9053095757" class="font-semibold text-brand hover:underline">905-309-5757</a>
+    </span>
+    <span class="hidden sm:inline">Mon–Fri 8:00 AM – 6:00 PM · Sat by appointment</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-amber-100">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-2">
+      <span class="w-10 h-10 rounded-xl bg-brand flex items-center justify-center font-display text-ink text-xl font-extrabold">L</span>
+      <div class="leading-tight">
+        <div class="font-display text-xl font-bold">Lake Dental</div>
+        <div class="text-xs text-ink/60">Grimsby, Ontario</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+      <a href="#about" class="hover:text-brandDark">About</a>
+      <a href="#services" class="hover:text-brandDark">Services</a>
+      <a href="#why" class="hover:text-brandDark">Why Us</a>
+      <a href="#faq" class="hover:text-brandDark">FAQ</a>
+      <a href="#contact" class="hover:text-brandDark">Contact</a>
+    </nav>
+    <a href="tel:9053095757" class="cta-pulse hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brandDark text-ink font-semibold px-4 py-2.5 rounded-full text-sm">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+      905-309-5757
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="relative bg-cream hero-clip overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 pt-12 pb-24 md:pt-20 md:pb-36 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 bg-white border border-amber-200 text-ink/80 text-xs font-semibold px-3 py-1.5 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-brand"></span> Trusted Grimsby Dentists Since 2008
+      </span>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl leading-[1.05] mt-5">
+        Your Smile, <span class="text-brand">Cared For</span> Like Family.
+      </h1>
+      <p class="mt-5 text-lg text-ink/75 max-w-xl">
+        Welcome to Lake Dental — a patient-first dental home in Grimsby, Ontario. From routine cleanings to full smile makeovers, our experienced team delivers gentle, modern dentistry in a calm, welcoming space.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="tel:9053095757" class="inline-flex items-center gap-2 bg-brand hover:bg-brandDark text-ink font-semibold px-6 py-3.5 rounded-full shadow-lg shadow-amber-200">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+          Book Your Visit
+        </a>
+        <a href="#services" class="inline-flex items-center gap-2 bg-white border border-ink/15 hover:border-brand text-ink font-semibold px-6 py-3.5 rounded-full">
+          Explore Services →
+        </a>
+      </div>
+      <div class="mt-8 flex items-center gap-6 text-sm text-ink/70">
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-brand" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          4.9 ★ Google Rating
+        </div>
+        <div>•</div>
+        <div>Same-day emergencies</div>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="absolute -top-6 -left-6 w-24 h-24 rounded-full bg-brand/20 blur-2xl"></div>
+      <div class="absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-brand/30 blur-3xl"></div>
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-amber-200/60 border-4 border-white">
+        <img src="https://image.qwenlm.ai/public_source/4a796b39-b4b1-45e7-ba08-c098534944bf/10d24dacc-e98b-4da5-a7b0-2f28d90dee40.png"
+             alt="Modern Grimsby dental clinic interior with comfortable chair and warm lighting"
+             class="img-hero" width="800" height="500" fetchpriority="high" />
+      </div>
+      <div class="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3 max-w-[220px]">
+        <div class="w-12 h-12 rounded-xl bg-brand flex items-center justify-center">
+          <svg class="w-6 h-6 text-ink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <div>
+          <div class="font-bold text-sm">Licensed & Insured</div>
+          <div class="text-xs text-ink/60">RCDSO Registered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="bg-cream">
+  <div class="max-w-7xl mx-auto px-5 -mt-10 md:-mt-14">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white rounded-3xl shadow-xl p-6 md:p-8 border border-amber-100">
+      <div class="text-center"><div class="font-display font-extrabold text-3xl md:text-4xl text-brand">18+</div><div class="text-sm text-ink/70 mt-1">Years Serving Grimsby</div></div>
+      <div class="text-center"><div class="font-display font-extrabold text-3xl md:text-4xl text-brand">5,000+</div><div class="text-sm text-ink/70 mt-1">Happy Patients</div></div>
+      <div class="text-center"><div class="font-display font-extrabold text-3xl md:text-4xl text-brand">6</div><div class="text-sm text-ink/70 mt-1">Core Services</div></div>
+      <div class="text-center"><div class="font-display font-extrabold text-3xl md:text-4xl text-brand">4.9★</div><div class="text-sm text-ink/70 mt-1">Google Reviews</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / EEAT -->
+<section id="about" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+    <div class="relative order-2 md:order-1">
+      <img src="https://image.qwenlm.ai/public_source/4a796b39-b4b1-45e7-ba08-c098534944bf/128c417d6-e963-465f-b727-0c4c4c030cc1.png"
+           alt="Lake Dental team of experienced Grimsby dentists"
+           class="rounded-3xl shadow-xl img-fixed" width="600" height="450" loading="lazy" />
+      <div class="absolute -top-4 -right-4 bg-brand text-ink font-bold px-5 py-3 rounded-2xl shadow-lg hidden md:block">
+        <div class="text-2xl font-display">18+</div>
+        <div class="text-xs">Years of Care</div>
+      </div>
+    </div>
+    <div class="order-1 md:order-2">
+      <span class="text-brand font-semibold tracking-wider text-sm uppercase">About Lake Dental</span>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl mt-3 leading-tight">
+        Experienced Grimsby Dentists You Can Trust
+      </h2>
+      <p class="mt-5 text-ink/75 leading-relaxed">
+        Finding a reliable dental home matters. At Lake Dental, our team brings together decades of hands-on clinical experience, advanced training, and a genuine passion for patient comfort. We are proud to be recognized as one of the most trusted <a href="https://grimsbylakedental.ca/" class="text-brandDark font-semibold underline decoration-brand/50 hover:decoration-brand">dentist grimsby</a> practices, serving families across the Niagara Region with honest, evidence-based care.
+      </p>
+      <p class="mt-4 text-ink/75 leading-relaxed">
+        Every treatment plan begins with a thorough exam, digital imaging, and a clear conversation about your goals and budget. We never recommend procedures you don't need. Our clinicians stay current with continuing education in restorative, cosmetic, and endodontic dentistry — so you receive care that reflects today's best practices.
+      </p>
+      <p class="mt-4 text-ink/75 leading-relaxed">
+        From your first phone call to your follow-up visit, we focus on what makes dental care feel different: warmth, transparency, and respect for your time. Whether you are a long-time resident or new to the area, you will feel welcome here.
+      </p>
+      <ul class="mt-6 grid sm:grid-cols-2 gap-3">
+        <li class="flex items-start gap-2"><span class="mt-1 w-5 h-5 rounded-full bg-brand/30 text-brand flex items-center justify-center text-xs font-bold">✓</span> RCDSO-registered clinicians</li>
+        <li class="flex items-start gap-2"><span class="mt-1 w-5 h-5 rounded-full bg-brand/30 text-brand flex items-center justify-center text-xs font-bold">✓</span> Digital X-rays & 3D imaging</li>
+        <li class="flex items-start gap-2"><span class="mt-1 w-5 h-5 rounded-full bg-brand/30 text-brand flex items-center justify-center text-xs font-bold">✓</span> Transparent treatment plans</li>
+        <li class="flex items-start gap-2"><span class="mt-1 w-5 h-5 rounded-full bg-brand/30 text-brand flex items-center justify-center text-xs font-bold">✓</span> Flexible financing options</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 md:py-28 bg-cream">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-brand font-semibold tracking-wider text-sm uppercase">Our Services</span>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl mt-3">Comprehensive Dental Care Under One Roof</h2>
+      <p class="mt-4 text-ink/70">From preventive check-ups to advanced restorations, our Grimsby dental team offers a full range of services designed to keep your smile healthy, functional, and beautiful.</p>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- General Dentistry -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">General Dentistry</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Routine cleanings, exams, fillings, and preventive care form the foundation of a healthy smile. Our general dentistry services focus on early detection, gentle hygiene, and long-term oral health for patients of every age.
+        </p>
+      </article>
+
+      <!-- Cosmetic Dentistry -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m0 0v3m0-3h3m-3 0H9m12-3a9 9 0 11-18 0 9 9 0 0118 0z"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">Cosmetic Dentistry</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Whitening, porcelain veneers, bonding, and smile design help you achieve the confident look you want. We blend artistry with precision to deliver natural, radiant results tailored to your facial features.
+        </p>
+        <img src="https://image.qwenlm.ai/public_source/4a796b39-b4b1-45e7-ba08-c098534944bf/10c073d59-e2be-49c8-81ad-ffae11088871.png" alt="Bright healthy smile after cosmetic dentistry" class="mt-4 rounded-2xl img-fixed" width="400" height="300" loading="lazy" />
+      </article>
+
+      <!-- Bridges and Dentures -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">Bridges & Dentures</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Missing teeth affect chewing, speech, and confidence. We craft custom bridges and dentures that fit comfortably, look natural, and restore full function — whether you need a single replacement or a full arch.
+        </p>
+      </article>
+
+      <!-- Root Canal Therapy -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">Root Canal Therapy</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Modern root canal treatment relieves pain and saves damaged teeth. Using advanced numbing techniques and rotary endodontics, we make the procedure comfortable and efficient — often completed in a single visit.
+        </p>
+        <img src="https://image.qwenlm.ai/public_source/4a796b39-b4b1-45e7-ba08-c098534944bf/1d8a02e6b-b8df-46f5-8496-2c565861bcdf.png" alt="Dentist performing root canal therapy" class="mt-4 rounded-2xl img-fixed" width="400" height="300" loading="lazy" />
+      </article>
+
+      <!-- Emergency Dentistry -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4a2 2 0 00-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">Emergency Dentistry</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Toothaches, broken teeth, and dental trauma can't wait. We reserve same-day appointments for urgent cases and offer after-hours guidance so you get fast relief when you need it most.
+        </p>
+        <img src="https://image.qwenlm.ai/public_source/4a796b39-b4b1-45e7-ba08-c098534944bf/1057677dc-4b82-49a7-8e34-9e05f13f7da8.png" alt="Emergency dental care available at Lake Dental Grimsby" class="mt-4 rounded-2xl img-fixed" width="400" height="300" loading="lazy" />
+      </article>
+
+      <!-- Night Guards -->
+      <article class="service-card bg-white rounded-3xl p-7 shadow-sm hover:shadow-xl transition-shadow border border-amber-100">
+        <div class="service-icon w-14 h-14 rounded-2xl bg-brand/20 flex items-center justify-center">
+          <svg class="w-7 h-7 text-brandDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-xl mt-5">Night Guards</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">
+          Grinding and clenching can wear down teeth and cause jaw pain. Custom-fitted night guards protect your enamel, reduce tension headaches, and improve sleep — made from precise digital impressions.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-brand font-semibold tracking-wider text-sm uppercase">Why Choose Us</span>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl mt-3">A Dental Experience Built Around You</h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <div class="bg-cream rounded-3xl p-8">
+        <div class="w-12 h-12 rounded-xl bg-brand flex items-center justify-center font-display font-extrabold text-ink text-xl">01</div>
+        <h3 class="font-display font-bold text-xl mt-5">Gentle, Judgment-Free Care</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">Dental anxiety is common — and completely understandable. Our team uses calm communication, modern comfort techniques, and sedation options so every visit feels safe and respectful.</p>
+      </div>
+      <div class="bg-cream rounded-3xl p-8">
+        <div class="w-12 h-12 rounded-xl bg-brand flex items-center justify-center font-display font-extrabold text-ink text-xl">02</div>
+        <h3 class="font-display font-bold text-xl mt-5">Modern Technology</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">Digital X-rays, intraoral cameras, and CAD/CAM restorations mean faster diagnoses, fewer visits, and more precise results — all with lower radiation exposure.</p>
+      </div>
+      <div class="bg-cream rounded-3xl p-8">
+        <div class="w-12 h-12 rounded-xl bg-brand flex items-center justify-center font-display font-extrabold text-ink text-xl">03</div>
+        <h3 class="font-display font-bold text-xl mt-5">Honest, Transparent Pricing</h3>
+        <p class="mt-3 text-ink/70 text-sm leading-relaxed">We explain every option and cost before treatment begins. No surprises, no pressure. We work with most insurance plans and offer flexible payment arrangements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 md:py-28 bg-ink text-cream">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="text-center">
+      <span class="text-brand font-semibold tracking-wider text-sm uppercase">Frequently Asked Questions</span>
+      <h2 class="font-display font-extrabold text-3xl md:text-5xl mt-3">Answers From Our Grimsby Dentists</h2>
+    </div>
+    <div class="mt-12 space-y-3">
+      <div class="faq-item bg-white/5 border border-white/10 rounded-2xl">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left">
+          <span class="font-semibold text-lg">How often should I visit the dentist in Grimsby?</span>
+          <span class="faq-icon text-brand text-2xl leading-none ml-4">+</span>
+        </button>
+        <div class="faq-answer px-5">
+          <p class="pb-5 text-cream/80 leading-relaxed">Most patients benefit from a professional cleaning and exam every six months. If you have gum disease, high cavity risk, or wear a night guard, we may recommend visits every three to four months. Your Grimsby dentist will personalize your schedule based on your oral health history.</p>
+        </div>
+      </div>
+      <div class="faq-item bg-white/5 border border-white/10 rounded-2xl">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left">
+          <span class="font-semibold text-lg">Do you accept new patients and dental insurance?</span>
+          <span class="faq-icon text-brand text-2xl leading-none ml-4">+</span>
+        </button>
+        <div class="faq-answer px-5">
+          <p class="pb-5 text-cream/80 leading-relaxed">Yes — we warmly welcome new patients of all ages and work with most major dental insurance providers. Our team handles pre-authorization and claims so you can focus on your care, not paperwork.</p>
+        </div>
+      </div>
+      <div class="faq-item bg-white/5 border border-white/10 rounded-2xl">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left">
+          <span class="font-semibold text-lg">What should I do in a dental emergency?</span>
+          <span class="faq-icon text-brand text-2xl leading-none ml-4">+</span>
+        </button>
+        <div class="faq-answer px-5">
+          <p class="pb-5 text-cream/80 leading-relaxed">Call us immediately at 905-309-5757. We reserve same-day slots for urgent cases like severe toothache, knocked-out teeth, or broken restorations. If after hours, follow our voicemail instructions for emergency guidance.</p>
+        </div>
+      </div>
+      <div class="faq-item bg-white/5 border border-white/10 rounded-2xl">
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left">
+          <span class="font-semibold text-lg">Is cosmetic dentistry covered by insurance?</span>
+          <span class="faq-icon text-brand text-2xl leading-none ml-4">+</span>
+        </button>
+        <div class="faq-answer px-5">
+          <p class="pb-5 text-cream/80 leading-relaxed">Purely cosmetic procedures like whitening are typically not covered. However, many restorative-cosmetic treatments — such as crowns, veneers for damaged teeth, or bridges — may qualify for partial coverage. We provide a detailed estimate before you begin.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="py-20 md:py-24 bg-brand">
+  <div class="max-w-5xl mx-auto px-5 text-center">
+    <h2 class="font-display font-extrabold text-3xl md:text-5xl text-ink leading-tight">Ready for a Healthier, Brighter Smile?</h2>
+    <p class="mt-5 text-ink/80 text-lg max-w-2xl mx-auto">Book your appointment with Lake Dental today. Our friendly team is here to answer questions, discuss treatment, and welcome you to our Grimsby family practice.</p>
+    <div class="mt-8 flex flex-wrap gap-4 justify-center">
+      <a href="tel:9053095757" class="inline-flex items-center gap-2 bg-ink text-cream font-semibold px-7 py-4 rounded-full hover:bg-ink/90">
+        <svg class="w-5 h-5 text-brand" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+        Call 905-309-5757
+      </a>
+      <a href="#services" class="inline-flex items-center gap-2 bg-white text-ink font-semibold px-7 py-4 rounded-full hover:bg-cream">
+        View All Services →
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-cream/80">
+  <div class="max-w-7xl mx-auto px-5 py-14 grid md:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-2">
+        <span class="w-10 h-10 rounded-xl bg-brand flex items-center justify-center font-display text-ink text-xl font-extrabold">L</span>
+        <div class="leading-tight">
+          <div class="font-display text-xl font-bold text-cream">Lake Dental</div>
+          <div class="text-xs text-cream/60">Grimsby, Ontario</div>
+        </div>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed">A trusted Grimsby dental practice delivering gentle, modern care for families across the Niagara Region.</p>
+    </div>
+    <div>
+      <h4 class="font-display font-bold text-cream mb-4">Services</h4>
+      <ul class="space-y-2 text-sm">
+        <li>General Dentistry</li>
+        <li>Cosmetic Dentistry</li>
+        <li>Bridges & Dentures</li>
+        <li>Root Canal Therapy</li>
+        <li>Emergency Dentistry</li>
+        <li>Night Guards</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display font-bold text-cream mb-4">Contact</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="tel:9053095757" class="hover:text-brand"> 905-309-5757</a></li>
+        <li>📍 Grimsby, Ontario</li>
+        <li>🕐 Mon–Fri 8AM–6PM</li>
+        <li>🕐 Sat by appointment</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display font-bold text-cream mb-4">Hours</h4>
+      <ul class="space-y-2 text-sm">
+        <li class="flex justify-between"><span>Monday – Friday</span><span class="text-brand">8:00 – 18:00</span></li>
+        <li class="flex justify-between"><span>Saturday</span><span class="text-brand">By appt</span></li>
+        <li class="flex justify-between"><span>Sunday</span><span class="text-brand">Closed</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 py-5 flex flex-wrap items-center justify-between gap-3 text-xs text-cream/60">
+      <span>© 2026 Lake Dental · Grimsby, Ontario. All rights reserved.</span>
+      <span>RCDSO Registered · Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Scroll fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('article, section > div > div, .service-card').forEach(el => {
+    el.classList.add('scroll-fade');
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
+
